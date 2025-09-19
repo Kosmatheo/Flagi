@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Flagi_kosmy</string>
+    <string name="Pytanie">Wybierz których kolorów nie ma we fladze Polski</string>
+    <string name="zla_odpowiedz">Zła odpowiedź</string>
+</resources>
